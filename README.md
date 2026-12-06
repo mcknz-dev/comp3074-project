@@ -18,4 +18,4 @@ Please note I had to push this to a brand new Repo as Jocelyn Brown was the owne
 2. Let Gradle sync
 3. Run it on an emulator
 
-## Add your Google Maps Key for that feature to work in stings.xml
+## Add your Google Maps Key for that feature to work in strings.xml
