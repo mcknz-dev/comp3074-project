@@ -2,7 +2,7 @@
 
 COMP3074 Android Project by Mackenzie Hodgson (101597352)
 
-#Please note I had to push this to a brand new Repo as Jocelyn Brown was the owner of the old one and has left the program! 
+## Please note I had to push this to a brand new Repo as Jocelyn Brown was the owner of the old one and has left the program! 
 
 ## What it does
 - List of restaurants, search by name or tag
